@@ -1,6 +1,6 @@
 # SidelineSwap Help Center — Mirror Index
 
-_Auto-generated. 242 published articles. Last synced 2026-12-09 23:16 UTC._
+_Auto-generated. 243 published articles. Last synced 2026-12-11 01:21 UTC._
 
 Read-only mirror of help.sidelineswap.com. Zendesk is the source of truth — edit articles there, never here.
 
@@ -158,7 +158,7 @@ Read-only mirror of help.sidelineswap.com. Zendesk is the source of truth — ed
 | [How to Find Favorited Items](https://help.sidelineswap.com/hc/en-us/articles/360010379259-How-to-Find-Favorited-Items) |  | 2023-09-14 | `articles/360010379259-how-to-find-favorited-items.md` |
 | [How to Find Your Referral Code](https://help.sidelineswap.com/hc/en-us/articles/360014280000-How-to-Find-Your-Referral-Code) |  | 2023-09-14 | `articles/360014280000-how-to-find-your-referral-code.md` |
 | [How to Manage your Notification Settings on SidelineSwap ](https://help.sidelineswap.com/hc/en-us/articles/4406858978322-How-to-Manage-your-Notification-Settings-on-SidelineSwap) | notifications, unsubscribe, subscribe | 2021-09-17 | `articles/4406858978322-how-to-manage-your-notification-settings-on-sidelineswap.md` |
-| [My email or phone number is "already in use" ](https://help.sidelineswap.com/hc/en-us/articles/27306287679132-My-email-or-phone-number-is-already-in-use) |  | 2026-05-07 | `articles/27306287679132-my-email-or-phone-number-is-already-in-use.md` |
+| [My email or phone number is "already in use"](https://help.sidelineswap.com/hc/en-us/articles/27306287679132-My-email-or-phone-number-is-already-in-use) |  | 2026-12-10 | `articles/27306287679132-my-email-or-phone-number-is-already-in-use.md` |
 | [North Carolina Sales Tax Reporting](https://help.sidelineswap.com/hc/en-us/articles/360011738399-North-Carolina-Sales-Tax-Reporting) |  | 2020-07-22 | `articles/360011738399-north-carolina-sales-tax-reporting.md` |
 | [SidelineSwap Badges](https://help.sidelineswap.com/hc/en-us/articles/360010356479-SidelineSwap-Badges) |  | 2025-07-16 | `articles/360010356479-sidelineswap-badges.md` |
 | [Tips for our Canadian Users](https://help.sidelineswap.com/hc/en-us/articles/360010356419-Tips-for-our-Canadian-Users) |  | 2026-09-08 | `articles/360010356419-tips-for-our-canadian-users.md` |
@@ -256,6 +256,7 @@ Read-only mirror of help.sidelineswap.com. Zendesk is the source of truth — ed
 | [What is the Definition of a "New" Item?](https://help.sidelineswap.com/hc/en-us/articles/360010361259-What-is-the-Definition-of-a-New-Item) |  | 2023-09-28 | `articles/360010361259-what-is-the-definition-of-a-new-item.md` |
 | [What Items You Can Sell](https://help.sidelineswap.com/hc/en-us/articles/360010255360-What-Items-You-Can-Sell) |  | 2020-07-24 | `articles/360010255360-what-items-you-can-sell.md` |
 | [Where to Find Received Offers](https://help.sidelineswap.com/hc/en-us/articles/360010255320-Where-to-Find-Received-Offers) |  | 2020-08-17 | `articles/360010255320-where-to-find-received-offers.md` |
+| [Why didn't some of my items get a shipping discount?](https://help.sidelineswap.com/hc/en-us/articles/32500988106396-Why-didn-t-some-of-my-items-get-a-shipping-discount) |  | 2026-12-10 | `articles/32500988106396-why-didnt-some-of-my-items-get-a-shipping-discount.md` |
 | [Why isn't my swap note printing?](https://help.sidelineswap.com/hc/en-us/articles/31338053069468-Why-isn-t-my-swap-note-printing) |  | 2026-10-26 | `articles/31338053069468-why-isnt-my-swap-note-printing.md` |
 
 ### Other Selling Programs

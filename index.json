@@ -1,7 +1,7 @@
 {
   "source": "help.sidelineswap.com",
-  "generated_at": "2026-12-09T23:16:29.033093+00:00",
-  "article_count": 242,
+  "generated_at": "2026-12-11T01:21:02.047663+00:00",
+  "article_count": 243,
   "articles": [
     {
       "id": 360010255880,
@@ -1903,11 +1903,11 @@
     },
     {
       "id": 27306287679132,
-      "title": "My email or phone number is \"already in use\" ",
+      "title": "My email or phone number is \"already in use\"",
       "section": "My Account",
       "category": "Managing My Account",
       "labels": [],
-      "updated_at": "2026-05-07T13:59:19Z",
+      "updated_at": "2026-12-10T20:18:04Z",
       "url": "https://help.sidelineswap.com/hc/en-us/articles/27306287679132-My-email-or-phone-number-is-already-in-use",
       "file": "articles/27306287679132-my-email-or-phone-number-is-already-in-use.md"
     },
@@ -2912,6 +2912,16 @@
       "updated_at": "2026-06-29T14:36:00Z",
       "url": "https://help.sidelineswap.com/hc/en-us/articles/360010255760-Why-aren-t-the-funds-in-my-bank-account",
       "file": "articles/360010255760-why-arent-the-funds-in-my-bank-account.md"
+    },
+    {
+      "id": 32500988106396,
+      "title": "Why didn't some of my items get a shipping discount?",
+      "section": "Listing & managing my items",
+      "category": "Selling",
+      "labels": [],
+      "updated_at": "2026-12-10T20:13:16Z",
+      "url": "https://help.sidelineswap.com/hc/en-us/articles/32500988106396-Why-didn-t-some-of-my-items-get-a-shipping-discount",
+      "file": "articles/32500988106396-why-didnt-some-of-my-items-get-a-shipping-discount.md"
     },
     {
       "id": 360016376699,
