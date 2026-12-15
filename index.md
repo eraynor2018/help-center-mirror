@@ -1,6 +1,6 @@
 # SidelineSwap Help Center — Mirror Index
 
-_Auto-generated. 243 published articles. Last synced 2026-12-13 23:38 UTC._
+_Auto-generated. 243 published articles. Last synced 2026-12-15 04:48 UTC._
 
 Read-only mirror of help.sidelineswap.com. Zendesk is the source of truth — edit articles there, never here.
 
