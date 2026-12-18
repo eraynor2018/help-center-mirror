@@ -1,7 +1,7 @@
 {
   "source": "help.sidelineswap.com",
-  "generated_at": "2026-12-17T14:58:18.546992+00:00",
-  "article_count": 243,
+  "generated_at": "2026-12-18T14:49:58.999893+00:00",
+  "article_count": 244,
   "articles": [
     {
       "id": 360010255880,
@@ -135,6 +135,16 @@
       "updated_at": "2020-08-04T19:22:14Z",
       "url": "https://help.sidelineswap.com/hc/en-us/articles/360010361879-Cashout-Basics",
       "file": "articles/360010361879-cashout-basics.md"
+    },
+    {
+      "id": 32676723217308,
+      "title": "Checkout says it can't calculate shipping",
+      "section": "Troubleshooting",
+      "category": "Buying",
+      "labels": [],
+      "updated_at": "2026-12-17T19:11:27Z",
+      "url": "https://help.sidelineswap.com/hc/en-us/articles/32676723217308-Checkout-says-it-can-t-calculate-shipping",
+      "file": "articles/32676723217308-checkout-says-it-cant-calculate-shipping.md"
     },
     {
       "id": 360010256240,

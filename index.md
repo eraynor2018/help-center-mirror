@@ -1,6 +1,6 @@
 # SidelineSwap Help Center — Mirror Index
 
-_Auto-generated. 243 published articles. Last synced 2026-12-17 14:58 UTC._
+_Auto-generated. 244 published articles. Last synced 2026-12-18 14:49 UTC._
 
 Read-only mirror of help.sidelineswap.com. Zendesk is the source of truth — edit articles there, never here.
 
@@ -84,6 +84,7 @@ Read-only mirror of help.sidelineswap.com. Zendesk is the source of truth — ed
 
 | Article | Labels | Updated | File |
 | --- | --- | --- | --- |
+| [Checkout says it can't calculate shipping](https://help.sidelineswap.com/hc/en-us/articles/32676723217308-Checkout-says-it-can-t-calculate-shipping) |  | 2026-12-17 | `articles/32676723217308-checkout-says-it-cant-calculate-shipping.md` |
 | [How to Buy from the UK as of 2021](https://help.sidelineswap.com/hc/en-us/articles/360018623600-How-to-Buy-from-the-UK-as-of-2021) | The UK, can't buy from the UK, Great Britain, England | 2023-09-19 | `articles/360018623600-how-to-buy-from-the-uk-as-of-2021.md` |
 | [How to close a dispute](https://help.sidelineswap.com/hc/en-us/articles/360018985980-How-to-close-a-dispute) | dispute, close dispute, disputed | 2021-03-02 | `articles/360018985980-how-to-close-a-dispute.md` |
 | [How to Open a Dispute](https://help.sidelineswap.com/hc/en-us/articles/360010256300-How-to-Open-a-Dispute) | not as advertised, how to open a dispute, not as pictured, return, need to return this, wrong | 2025-12-16 | `articles/360010256300-how-to-open-a-dispute.md` |
