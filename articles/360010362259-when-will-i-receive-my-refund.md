@@ -5,7 +5,7 @@ section: Refunds
 section_id: 360003193639
 category: Buying
 labels: [when will i get my refund, when will my credit card be refunded, when will i get my money back, when I can expect that money back in account, my payment, my payment back, When will I see the payment, refund, business day, longer, how long]
-updated_at: "2026-06-26T17:46:51Z"
+updated_at: "2026-12-28T18:30:01Z"
 url: "https://help.sidelineswap.com/hc/en-us/articles/360010362259-When-will-I-receive-my-refund"
 ---
 
@@ -22,6 +22,10 @@ If your refund still hasn't appeared after 10 days:
 1. **Check the refund receipt** we emailed you. It confirms the date the refund was issued and the payment method it was returned to.
 2. **Contact your bank or card issuer first** with that receipt. Refunds return to your original payment method, and once we've issued the refund the remaining time is controlled by your bank. This is also true if the original card is now expired or closed — the funds still post to the underlying account.
 3. **If your bank has no record after that,** contact SidelineSwap Support and include the refund receipt.
+
+#### I was refunded, but I still see a charge
+
+If you see two charges and only one was refunded, the other is usually a temporary hold from a payment that didn't go through, for example if you tried to buy the item again. A hold isn't a completed charge. Your bank releases it automatically, typically within a few business days, and SidelineSwap can't release it faster. Check your bank or card app: a hold shows as pending, and a completed charge shows as posted. If a second charge for the same order has posted, contact SidelineSwap Support with your receipt.
 
 #### Refunds on Buy Now, Pay Later through Sezzle
 

@@ -1,6 +1,6 @@
 # SidelineSwap Help Center — Mirror Index
 
-_Auto-generated. 244 published articles. Last synced 2026-12-27 15:13 UTC._
+_Auto-generated. 244 published articles. Last synced 2026-12-28 18:49 UTC._
 
 Read-only mirror of help.sidelineswap.com. Zendesk is the source of truth — edit articles there, never here.
 
@@ -68,7 +68,7 @@ Read-only mirror of help.sidelineswap.com. Zendesk is the source of truth — ed
 | [How Warranties Work](https://help.sidelineswap.com/hc/en-us/articles/360010362239-How-Warranties-Work) | warranty, warranties | 2023-09-28 | `articles/360010362239-how-warranties-work.md` |
 | [What is the Refund Policy?](https://help.sidelineswap.com/hc/en-us/articles/360010362279-What-is-the-Refund-Policy) |  | 2024-07-30 | `articles/360010362279-what-is-the-refund-policy.md` |
 | [When will I receive my refund after a dispute?](https://help.sidelineswap.com/hc/en-us/articles/360017475720-When-will-I-receive-my-refund-after-a-dispute) | when am i refunded, dispute returned, package was returned to the seller | 2024-09-13 | `articles/360017475720-when-will-i-receive-my-refund-after-a-dispute.md` |
-| [When will I receive my refund?](https://help.sidelineswap.com/hc/en-us/articles/360010362259-When-will-I-receive-my-refund) | when will i get my refund, when will my credit card be refunded, when will i get my money back, when I can expect that money back in account, my payment, my payment back, When will I see the payment, refund, business day, longer, how long | 2026-06-26 | `articles/360010362259-when-will-i-receive-my-refund.md` |
+| [When will I receive my refund?](https://help.sidelineswap.com/hc/en-us/articles/360010362259-When-will-I-receive-my-refund) | when will i get my refund, when will my credit card be refunded, when will i get my money back, when I can expect that money back in account, my payment, my payment back, When will I see the payment, refund, business day, longer, how long | 2026-12-28 | `articles/360010362259-when-will-i-receive-my-refund.md` |
 
 ### SidelineSwap Gift Cards
 
