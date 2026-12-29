@@ -1,6 +1,6 @@
 # SidelineSwap Help Center — Mirror Index
 
-_Auto-generated. 244 published articles. Last synced 2026-12-28 18:49 UTC._
+_Auto-generated. 244 published articles. Last synced 2026-12-29 16:20 UTC._
 
 Read-only mirror of help.sidelineswap.com. Zendesk is the source of truth — edit articles there, never here.
 
@@ -15,7 +15,7 @@ Read-only mirror of help.sidelineswap.com. Zendesk is the source of truth — ed
 | [How do returns work?](https://help.sidelineswap.com/hc/en-us/articles/360010362019-How-do-returns-work) | Refund, Return | 2025-11-06 | `articles/360010362019-how-do-returns-work.md` |
 | [How SidelineSwap Product Rankings Work](https://help.sidelineswap.com/hc/en-us/articles/4402828329106-How-SidelineSwap-Product-Rankings-Work) | ranking, product, product ranking, gear expert | 2025-06-11 | `articles/4402828329106-how-sidelineswap-product-rankings-work.md` |
 | [How to Cancel a Purchase](https://help.sidelineswap.com/hc/en-us/articles/360010256080-How-to-Cancel-a-Purchase) | cancel my purchase, cancel my order, seller never shipped | 2025-11-06 | `articles/360010256080-how-to-cancel-a-purchase.md` |
-| [How to Message a Seller](https://help.sidelineswap.com/hc/en-us/articles/4406872150802-How-to-Message-a-Seller) | message, contact, send | 2023-08-10 | `articles/4406872150802-how-to-message-a-seller.md` |
+| [How to Message a Seller](https://help.sidelineswap.com/hc/en-us/articles/4406872150802-How-to-Message-a-Seller) | message, contact, send | 2026-12-29 | `articles/4406872150802-how-to-message-a-seller.md` |
 | [My Purchase Never Shipped](https://help.sidelineswap.com/hc/en-us/articles/360010256000-My-Purchase-Never-Shipped) | cancel my, cancel swap, cancel my order | 2025-12-16 | `articles/360010256000-my-purchase-never-shipped.md` |
 | [Payment Information Security](https://help.sidelineswap.com/hc/en-us/articles/360010255980-Payment-Information-Security) |  | 2020-07-24 | `articles/360010255980-payment-information-security.md` |
 | [What does Fast Shipping mean?](https://help.sidelineswap.com/hc/en-us/articles/360018476400-What-does-Fast-Shipping-mean) |  | 2020-12-18 | `articles/360018476400-what-does-fast-shipping-mean.md` |
@@ -227,7 +227,7 @@ Read-only mirror of help.sidelineswap.com. Zendesk is the source of truth — ed
 | [How to approve a return](https://help.sidelineswap.com/hc/en-us/articles/12629387707036-How-to-approve-a-return) | dispute, return, label, dispute resolution team, allow return, return shipping, authorize return | 2024-02-14 | `articles/12629387707036-how-to-approve-a-return.md` |
 | [How to Cancel a Sale](https://help.sidelineswap.com/hc/en-us/articles/360010361759-How-to-Cancel-a-Sale) | this is no longer available, already sold, These already sold, cancel my swap, refund the buyer, please cancel | 2023-09-14 | `articles/360010361759-how-to-cancel-a-sale.md` |
 | [How to issue a partial refund](https://help.sidelineswap.com/hc/en-us/articles/360019889440-How-to-issue-a-partial-refund) | refund, partial, partial refund | 2023-08-16 | `articles/360019889440-how-to-issue-a-partial-refund.md` |
-| [What is the Dispute Policy?](https://help.sidelineswap.com/hc/en-us/articles/360010361699-What-is-the-Dispute-Policy) | not as advertised, open a dispute, dispute, wrong item, wrong size | 2024-09-10 | `articles/360010361699-what-is-the-dispute-policy.md` |
+| [What is the Dispute Policy?](https://help.sidelineswap.com/hc/en-us/articles/360010361699-What-is-the-Dispute-Policy) | not as advertised, open a dispute, dispute, wrong item, wrong size | 2026-12-29 | `articles/360010361699-what-is-the-dispute-policy.md` |
 
 ### Listing & managing my items
 
@@ -357,13 +357,13 @@ Read-only mirror of help.sidelineswap.com. Zendesk is the source of truth — ed
 | --- | --- | --- | --- |
 | [How does free and discounted shipping work?](https://help.sidelineswap.com/hc/en-us/articles/4410656215314-How-does-free-and-discounted-shipping-work) | shipping, fixed rate, fixed, rate, free, free shipping, discounted shipping, discount, discounted | 2022-05-18 | `articles/4410656215314-how-does-free-and-discounted-shipping-work.md` |
 | [How is shipping calculated?](https://help.sidelineswap.com/hc/en-us/articles/360010265180-How-is-shipping-calculated) | shipping, rate, too much, high, expensive, cost | 2023-11-10 | `articles/360010265180-how-is-shipping-calculated.md` |
-| [How to Change a Shipping Address](https://help.sidelineswap.com/hc/en-us/articles/360010255620-How-to-Change-a-Shipping-Address) | wrong, wrong address, new shipping label, new address, change address, shipping label, address, new label | 2023-09-14 | `articles/360010255620-how-to-change-a-shipping-address.md` |
+| [How to Change a Shipping Address](https://help.sidelineswap.com/hc/en-us/articles/360010255620-How-to-Change-a-Shipping-Address) | wrong, wrong address, new shipping label, new address, change address, shipping label, address, new label | 2026-12-29 | `articles/360010255620-how-to-change-a-shipping-address.md` |
 | [How to do an in-person swap](https://help.sidelineswap.com/hc/en-us/articles/360013870979-How-to-do-an-in-person-swap) | in person, meet up, exchange, near, local, locally, pick up, personally, close | 2024-01-30 | `articles/360013870979-how-to-do-an-in-person-swap.md` |
 | [How to File a Claim for an Insured Item](https://help.sidelineswap.com/hc/en-us/articles/9098202157596-How-to-File-a-Claim-for-an-Insured-Item) | insure, insurance, insured | 2026-04-29 | `articles/9098202157596-how-to-file-a-claim-for-an-insured-item.md` |
 | [How to Generate a Scan Sheet](https://help.sidelineswap.com/hc/en-us/articles/4585648560540-How-to-Generate-a-Scan-Sheet) | usps, print, bulk, scan, sheet, bulk print, scan sheet | 2022-03-31 | `articles/4585648560540-how-to-generate-a-scan-sheet.md` |
 | [How to Insure your Items](https://help.sidelineswap.com/hc/en-us/articles/9098057556892-How-to-Insure-your-Items) | insure, insurance, insuring, insured, claim, lost | 2026-09-21 | `articles/9098057556892-how-to-insure-your-items.md` |
 | [How to Ship on SidelineSwap](https://help.sidelineswap.com/hc/en-us/articles/360010265220-How-to-Ship-on-SidelineSwap) |  | 2022-02-25 | `articles/360010265220-how-to-ship-on-sidelineswap.md` |
-| [How to ship with your own shipping label](https://help.sidelineswap.com/hc/en-us/articles/4411935113362-How-to-ship-with-your-own-shipping-label) | address, new label, my own, shipped on my own, not accepted, usps, new tracking, tracking number, shipped, printer, on my own, business account, print | 2022-12-16 | `articles/4411935113362-how-to-ship-with-your-own-shipping-label.md` |
+| [How to ship with your own shipping label](https://help.sidelineswap.com/hc/en-us/articles/4411935113362-How-to-ship-with-your-own-shipping-label) | address, new label, my own, shipped on my own, not accepted, usps, new tracking, tracking number, shipped, printer, on my own, business account, print | 2026-12-29 | `articles/4411935113362-how-to-ship-with-your-own-shipping-label.md` |
 | [How to Update your Shipment](https://help.sidelineswap.com/hc/en-us/articles/7005628639132-How-to-Update-your-Shipment) | label, address, tracking, print, update, number | 2022-12-16 | `articles/7005628639132-how-to-update-your-shipment.md` |
 | [Safely Shipping and Receiving Packages](https://help.sidelineswap.com/hc/en-us/articles/360013785899-Safely-Shipping-and-Receiving-Packages) |  | 2021-08-23 | `articles/360013785899-safely-shipping-and-receiving-packages.md` |
 | [Shipping with Chit Chats from Canada](https://help.sidelineswap.com/hc/en-us/articles/23537900186268-Shipping-with-Chit-Chats-from-Canada) |  | 2025-11-27 | `articles/23537900186268-shipping-with-chit-chats-from-canada.md` |

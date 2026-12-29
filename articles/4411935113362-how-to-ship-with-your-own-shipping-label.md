@@ -5,7 +5,7 @@ section: Shipping FAQs
 section_id: 360003154760
 category: Shipping
 labels: [address, new label, my own, shipped on my own, not accepted, usps, new tracking, tracking number, shipped, printer, on my own, business account, print]
-updated_at: "2022-12-16T17:03:35Z"
+updated_at: "2026-12-29T04:02:12Z"
 url: "https://help.sidelineswap.com/hc/en-us/articles/4411935113362-How-to-ship-with-your-own-shipping-label"
 ---
 
@@ -28,3 +28,7 @@ When you click to do so, a window will pop up that provides you with the buyer's
 ![Screenshot_2022-12-15_at_1.45.58_PM.png](https://help.sidelineswap.com/hc/article_attachments/6992979701020)
 
 Once you've added the shipping information, your swap will update as the tracking updates. As usual, when the swap gets delivered, the buyer will have 72 hours to accept or reject the swap before the funds, including your shipping reimbursement, are automatically released to you.
+
+#### Can I switch from my own label to a SidelineSwap label?
+
+Yes, as long as you haven't shipped the package yet. You can't switch back from the swap page, but our team can create a SidelineSwap label for you. Contact SidelineSwap Support with your Swap ID and ask for a prepaid label.

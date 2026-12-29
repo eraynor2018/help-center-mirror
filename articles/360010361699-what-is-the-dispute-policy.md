@@ -5,7 +5,7 @@ section: Disputes & Refunds
 section_id: 360003193539
 category: Selling
 labels: [not as advertised, open a dispute, dispute, wrong item, wrong size]
-updated_at: "2024-09-10T19:25:05Z"
+updated_at: "2026-12-29T03:59:21Z"
 url: "https://help.sidelineswap.com/hc/en-us/articles/360010361699-What-is-the-Dispute-Policy"
 ---
 
@@ -34,6 +34,10 @@ If the item is as advertised and the Buyer has determined that it’s simply not
 All disputing Buyers have to enter the SidelineSwap Dispute protocol to prove that the order is worthy of a return and a refund. Only SidelineSwap can refund an order, meaning a Buyer cannot withdraw a payment without SidelineSwap's authorization. If a dispute is warranted, we strongly advise negotiating a partial refund to avoid the hassle and cost of a return. If the order is to be returned, **SidelineSwap will cover the cost of shipping to the Buyer and the Seller will be required to cover the cost of return shipping.**
 
 We always defer to tracking on an order. If tracking shows that the package has been delivered, SidelineSwap considers the order delivered, even if the Buyer claims otherwise.
+
+#### Can I appeal a dispute decision?
+
+No. Once SidelineSwap has made a decision on a dispute, it's final and can't be appealed. If you're a buyer and still don't want the item, you can message the seller to ask if they'd accept a return, though they don't have to. You can also relist the item in your own locker, and we'll waive the seller fee when it sells.
 
 **Relevant articles:**
 
